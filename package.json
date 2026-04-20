@@ -1,0 +1,32 @@
+{
+  "name": "playwrightproject",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test ClientAPIUsingAPIAutomation.spec.js --debug",
+    "regression": "npx playwright test --grep @Web",
+    "api": "npx playwright test --grep @API",
+    "typeScript": "npx playwright test --grep @TypeScript",
+    "cucumberRegression":"npx cucumber-js --tags \"@Smoke and @Regression\" --retry 1 --parallel 2 --exit --format html:cucumber-report.html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.8.1",
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.5.2",
+    "allure-playwright": "^3.7.1",
+    "typescript": "^6.0.3"
+  },
+  "directories": {
+    "test": "tests"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "playwright": "^1.59.1",
+    "playwright-core": "^1.59.1",
+    "undici-types": "^7.18.2"
+  }
+}
